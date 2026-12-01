@@ -1,0 +1,8 @@
+{
+  "probeId": "readiness-rg1704",
+  "intervalMs": 5000,
+  "timeoutMs": 1500,
+  "failureThreshold": 3,
+  "successThreshold": 1,
+  "generatedAt": "2026-12-01T04:54:44.697Z"
+}
